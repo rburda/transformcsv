@@ -1,0 +1,78 @@
+{
+  "columns": [
+    {
+      "name": "OrderID",
+      "formatter": {
+        "type": "number",
+        "inputPattern": "#",
+        "outputPattern": "#"
+      },
+      "components": [
+        {
+          "name": "Order Number",
+          "type": "input"
+        }
+      ]
+    },
+    {
+      "name": "OrderDate",
+      "formatter": {
+        "type": "date",
+        "inputPattern": "yyyyMMdd",
+        "outputPattern": "yyyydd"
+      },
+      "components": [
+        {
+          "name": "Year",
+          "type": "input"
+        },
+        {
+          "name": "Month",
+          "type": "input"
+        },
+        {
+          "name": "Day",
+          "type": "input"
+        }
+      ]
+    },
+    {
+      "name": "ProductId",
+      "formatter": {
+        "type": "noop"
+      },
+      "components": [
+        {
+          "name": "Product Number",
+          "type": "input"
+        }
+      ]
+    },
+    {
+      "name": "Quantity",
+      "formatter": {
+        "type": "number",
+        "inputPattern": "#,##0.#",
+        "outputPattern": "#,###0.00"
+      },
+      "components": [
+        {
+          "name": "Count",
+          "type": "input"
+        }
+      ]
+    },
+    {
+      "name": "Unit",
+      "formatter": {
+        "type": "noop"
+      },
+      "components": [
+        {
+          "type": "static",
+          "value": "kg"
+        }
+      ]
+    }
+  ]
+}
