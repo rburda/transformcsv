@@ -13,6 +13,14 @@ Simple library to transform a csv file to match a specified configuration.
 - `java -jar target/transform-1.0-jar-with-dependencies.jar -c <config> -i <input_csv> -o <output_csv>`
 - use `java -jar target/transform-1.0-jar-with-dependencies.jar -h` for more info
 
+- pre-packaged example:
+```
+java -jar target/transform-1.0-jar-with-dependencies.jar \
+ -c ./src/test/resources/sampleConfig.json \
+ -i ./src/test/resources/transform_happypath_input.csv \
+ -o ~/tmp/transform_output_example.csv
+```
+
 ### Configuration
 Each run requires a configuration file which describes the transformations requested.
 A sample configuration can be found [here](src/test/resources/sampleConfig.json)
