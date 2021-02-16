@@ -40,6 +40,7 @@ public class Driver {
             }
             System.exit(1);
         }
+        System.out.println("Transformation successful");
     }
 
 

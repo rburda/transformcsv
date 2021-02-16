@@ -8,7 +8,6 @@ import com.rb.crisp.exception.FatalException;
 import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 
 import java.nio.file.Files;
-import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
@@ -30,7 +29,7 @@ public final class Config {
         }
     }
 
-    private List<Column> columns;
+    private final List<Column> columns;
 
     @JsonCreator
     public Config(@JsonProperty("columns") List<Column> columns) {
@@ -38,7 +37,7 @@ public final class Config {
     }
 
     public List<Column> getColumns() {
-        return columns;
+        return new ArrayList<>(columns);
     }
 
     public List<String> getColumnNames() {
@@ -60,6 +59,5 @@ public final class Config {
     @Override
     public String toString() {
         return new ReflectionToStringBuilder(this).toString();
-
     }
 }

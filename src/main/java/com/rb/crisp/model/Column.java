@@ -11,9 +11,9 @@ import java.util.List;
 import java.util.Map;
 
 public final class Column {
-    private String name;
-    private ColumnFormatter formatter;
-    private List<RawComponent> components;
+    private final String name;
+    private final ColumnFormatter formatter;
+    private final List<RawComponent> components;
 
     @JsonCreator
     public Column(
