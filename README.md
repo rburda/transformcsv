@@ -44,7 +44,7 @@ NOTE: Documentation for format patterns are listed below:
 - [Date](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 
 ## Architecture
-![alt text][docs/Model.png]
+![alt text](docs/Model.png)
 
 ## Assumptions
 - Lowering memory usage is better than speed in converting output
